@@ -1,6 +1,8 @@
 # Janaka Madhusankha — Engineering Biography
 
-A biography-first static portfolio for **https://mjmax.github.io/janakamwm/**. The opening follows the supplied white-and-navy reference: identity and education, portrait, four engineering specialties, and five navigation cards. Background and education appear before the detailed engineering work.
+Note: This ite is created using https://sites.google.com/view/janakamwm as the reference.
+
+A portfolio with biography for **https://mjmax.github.io/janakamwm/**. The design of this website follows the a white-and-navy reference generated using AI: identity and education, portrait, four engineering specialties, and five navigation cards. Background and education appear before the detailed engineering work.
 
 ## View locally
 
@@ -13,11 +15,11 @@ Open `index.html` in Chrome, or run `npm start` and open http://127.0.0.1:4173/j
 - `styles.css`: underlying layouts, case studies, galleries, responsive rules, and image viewer.
 - `galleries.js`: 63 original images and captions organized by project.
 - `app.js`: mobile navigation, image viewer, keyboard controls, and active section indication.
-- `assets/original-1.jpg`: existing personal portrait used in the introduction. A formal headshot can replace this reference in the hero image. The image is displayed with CSS cropping; the original bytes are unchanged.
+- `assets/original-1.jpg`: Personal portrait used in the introduction. The image is displayed with CSS cropping; the original bytes are unchanged.
 
 The full Rinstrum section includes T720, X320 Bluetooth, battery management, OPTO22 I/O, production tester updates, and the tilt sensor. Research, robotics, hybrid energy storage, industrial electrical work, internships, academic subjects, publications, and the résumé are included within the page. The T720 aerospace reference and professional/social profiles retain external links.
 
-Original Drive/YouTube videos and documents are embedded. They need internet access and remain subject to the original owners' access settings and host availability. Photographs and diagrams are stored locally. Google Fonts is optional; local fallback fonts are provided.
+Original Drive/YouTube videos and documents are embedded. They need internet access and remain subject to the original owners' access settings and host availability. Photographs and diagrams are stored locally.
 
 ## Template switch
 
@@ -41,4 +43,4 @@ The build writes the deployable files to `dist/`. Assets use relative paths for 
 
 ## Sources
 
-Content and original project graphics were taken from the owner's Google Site at https://sites.google.com/view/janakamwm, including its professional experience, research, robotics, undergraduate project, publications, academic standings, and résumé pages. Grammar and spelling were corrected, and content was reorganized for the new layout. The education navigation card uses a photograph of SIU Carbondale’s Altgeld Hall by Devout1145, licensed CC BY-SA 4.0. Attribution and source links appear in the education section and assets/siu-campus-credit.txt.
+Content and original project graphics were taken from the Google Site at https://sites.google.com/view/janakamwm, including its professional experience, research, robotics, undergraduate project, publications, academic standings, and résumé pages. The content was reorganized for the new layout with the necessary grammar and spelling corrections. The education navigation card uses a photograph of SIU Carbondale’s Altgeld Hall by Devout1145, licensed CC BY-SA 4.0. Attribution and source links appear in the education section and assets/siu-campus-credit.txt.
