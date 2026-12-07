@@ -1,6 +1,6 @@
 # Janaka Madhusankha — Engineering Biography
 
-Note: This ite is created using https://sites.google.com/view/janakamwm as the reference.
+Note: This web site is created using https://sites.google.com/view/janakamwm as the reference.
 
 A portfolio with biography for **https://mjmax.github.io/janakamwm/**. The design of this website follows the a white-and-navy reference generated using AI: identity and education, portrait, four engineering specialties, and five navigation cards. Background and education appear before the detailed engineering work.
 
