@@ -11,7 +11,7 @@ const PROJECT_GALLERIES = {
     },
     {
       "src": "assets/gallery/rinstrum-3.jpg",
-      "caption": "Electronics and firmware development environment"
+      "caption": "My workbench and development setup at Rinstrum"
     },
     {
       "src": "assets/gallery/rinstrum-4.jpg",
@@ -35,7 +35,7 @@ const PROJECT_GALLERIES = {
     },
     {
       "src": "assets/gallery/rinstrum-9.jpg",
-      "caption": "T720 board design"
+      "caption": "T720 initial board CAD design"
     },
     {
       "src": "assets/gallery/rinstrum-10.jpg",
@@ -43,7 +43,7 @@ const PROJECT_GALLERIES = {
     },
     {
       "src": "assets/gallery/rinstrum-11.jpg",
-      "caption": "T720 circuit board"
+      "caption": "T720 final production ready circuit board"
     },
     {
       "src": "assets/gallery/rinstrum-12.jpg",
@@ -71,15 +71,15 @@ const PROJECT_GALLERIES = {
     },
     {
       "src": "assets/gallery/rinstrum-18.jpg",
-      "caption": "Bluetooth module circuit detail"
-    },
-    {
-      "src": "assets/gallery/rinstrum-19.jpg",
       "caption": "Battery management module"
     },
     {
+      "src": "assets/gallery/rinstrum-19.jpg",
+      "caption": "Bluetooth accessory board (front view)"
+    },
+    {
       "src": "assets/gallery/rinstrum-20.jpg",
-      "caption": "Bluetooth accessory board"
+      "caption": "Bluetooth accessory board (rear view)"
     },
     {
       "src": "assets/gallery/rinstrum-21.jpg",
